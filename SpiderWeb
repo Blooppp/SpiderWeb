@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spider-Man Responsive Page</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0f1a;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(90deg, #8b0000, #001f5b);
+}
+
+.logo {
+    color: #ff3b3b;
+    margin-bottom: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #ff3b3b;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ff0000, #001f5b);
+}
+.about {
+    padding: 30px;
+    text-align: center;
+}
+
+.gallery {
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr; /* mobile first */
+    gap: 15px;
+}
+
+.card {
+    background: #111827;
+    border: 2px solid #ff0000;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #001f5b;
+    border-color: #00aaff;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000814;
+}
+
+@media (min-width: 768px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .nav-links {
+        flex-direction: row;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1 class="logo">🕷️ SpiderWeb</h1>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</header>
+
+<section class="hero">
+    <h2>Welcome!</h2>
+    <p>Your Friendly Neighborhood Responsive Website</p>
+    <p>With Great Power Comes Great Responsibility</p>
+</section>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a BSIT student learning web development. 
+        This Spider-Man themed webpage demonstrates responsive design using Flexbox and CSS Grid.
+    </p>
+</section>
+
+<section class="gallery">
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">🕷️ Hero Suit</div>
+        <div class="card">🕸️ Web Power</div>
+        <div class="card">🏙️ New York</div>
+        <div class="card">🦸 Action</div>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 SpiderWeb | BSIT Student</p>
+</footer>
+
+</body>
+</html>
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1 class="logo">🕷️ SpiderWeb</h1>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</header>
+
+<section class="hero">
+    <h2>Welcome!</h2>
+    <p>Your Friendly Neighborhood Responsive Website</p>
+    <p>With Great Power Comes Great Responsibility</p>
+</section>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a BSIT student learning web development. 
+        This Spider-Man themed webpage demonstrates responsive design using Flexbox and CSS Grid.
+    </p>
+</section>
+
+<section class="gallery">
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">🕷️ Hero Suit</div>
+        <div class="card">🕸️ Web Power</div>
+        <div class="card">🏙️ New York</div>
+        <div class="card">🦸 Action</div>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 SpiderWeb | BSIT Student</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spider-Man Responsive Page</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0f1a;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(90deg, #8b0000, #001f5b);
+}
+
+.logo {
+    color: #ff3b3b;
+    margin-bottom: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #ff3b3b;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ff0000, #001f5b);
+}
+.about {
+    padding: 30px;
+    text-align: center;
+}
+
+.gallery {
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr; /* mobile first */
+    gap: 15px;
+}
+
+.card {
+    background: #111827;
+    border: 2px solid #ff0000;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #001f5b;
+    border-color: #00aaff;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000814;
+}
+
+@media (min-width: 768px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .nav-links {
+        flex-direction: row;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1 class="logo">🕷️ SpiderWeb</h1>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</header>
+
+<section class="hero">
+    <h2>Welcome!</h2>
+    <p>Your Friendly Neighborhood Responsive Website</p>
+    <p>With Great Power Comes Great Responsibility</p>
+</section>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a BSIT student learning web development. 
+        This Spider-Man themed webpage demonstrates responsive design using Flexbox and CSS Grid.
+    </p>
+</section>
+
+<section class="gallery">
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">🕷️ Hero Suit</div>
+        <div class="card">🕸️ Web Power</div>
+        <div class="card">🏙️ New York</div>
+        <div class="card">🦸 Action</div>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 SpiderWeb | BSIT Student</p>
+</footer>
+
+</body>
+</html>
